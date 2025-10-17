@@ -39,6 +39,7 @@ public class StudentController {
 
     @DeleteMapping("/deleteStudentById/{id}")
     public ResponseEntity<String> deleteStudentById(@PathVariable Long id){
+        System.out.println(id);
         return studentService.deleteStudent(id);
     }
 
