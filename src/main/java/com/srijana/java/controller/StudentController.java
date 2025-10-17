@@ -34,6 +34,7 @@ public class StudentController {
 
     @PutMapping("/updateStudent/{id}")
     public ResponseEntity<String> updateStudent( @PathVariable Long id, @Valid @RequestBody Student student){
+       System.out.println(id);
         return studentService.updateStudent(id, student);
     }
 
